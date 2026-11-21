@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "minecraft:paper" },
+    { "item": "minecraft:lapis_lazuli" }
+  ],
+  "result": { "item": "blueprintbuilder:blank_blueprint" }
+}

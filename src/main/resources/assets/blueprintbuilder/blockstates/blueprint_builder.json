@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "blueprintbuilder:block/blueprint_builder" },
+    "facing=east":  { "model": "blueprintbuilder:block/blueprint_builder", "y": 90 },
+    "facing=south": { "model": "blueprintbuilder:block/blueprint_builder", "y": 180 },
+    "facing=west":  { "model": "blueprintbuilder:block/blueprint_builder", "y": 270 }
+  }
+}

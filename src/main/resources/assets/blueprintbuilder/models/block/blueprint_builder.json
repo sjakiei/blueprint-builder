@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "blueprintbuilder:block/builder_top",
+    "front": "blueprintbuilder:block/builder_front",
+    "side": "blueprintbuilder:block/builder_side"
+  }
+}
